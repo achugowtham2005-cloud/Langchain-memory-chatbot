@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Gemini Memory Chatbot</title>
+
+    <link
+        rel="stylesheet"
+        href="/static/style.css"
+    >
+
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- Sidebar -->
+
+        <aside class="sidebar">
+
+            <div class="brand">
+
+                <div class="brand-icon">
+                    ✦
+                </div>
+
+                <div>
+                    <h2>Gemini AI</h2>
+                    <span>Memory Chatbot</span>
+                </div>
+
+            </div>
+
+
+            <button
+                class="new-chat"
+                onclick="location.reload()"
+            >
+
+                <span>＋</span>
+                New Chat
+
+            </button>
+
+
+            <div class="sidebar-info">
+
+                <div class="info-item">
+
+                    <span class="info-icon">🧠</span>
+
+                    <div>
+                        <strong>Memory Enabled</strong>
+                        <p>Remembers your conversation</p>
+                    </div>
+
+                </div>
+
+
+                <div class="info-item">
+
+                    <span class="info-icon">⚡</span>
+
+                    <div>
+                        <strong>Gemini 2.5 Flash</strong>
+                        <p>Fast AI responses</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="sidebar-footer">
+
+                <span class="status-dot"></span>
+
+                <span>AI is online</span>
+
+            </div>
+
+        </aside>
+
+
+        <!-- Main Chat -->
+
+        <main class="chat-container">
+
+
+            <!-- Header -->
+
+            <header class="chat-header">
+
+                <div class="header-left">
+
+                    <div class="ai-avatar">
+                        ✦
+                    </div>
+
+                    <div>
+
+                        <h1>Gemini Assistant</h1>
+
+                        <p>
+                            <span class="online-dot"></span>
+                            Online
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <button
+                    class="clear-btn"
+                    onclick="location.reload()"
+                    title="New conversation"
+                >
+
+                    ⟳
+
+                </button>
+
+            </header>
+
+
+            <!-- Chat Messages -->
+
+            <section id="chat-box" class="chat-box">
+
+                <div class="welcome">
+
+                    <div class="welcome-icon">
+                        ✦
+                    </div>
+
+                    <h2>
+                        How can I help you?
+                    </h2>
+
+                    <p>
+                        Ask me anything. I'll remember
+                        our conversation as we chat.
+                    </p>
+
+
+                    <div class="suggestions">
+
+                        <button
+                            onclick="setMessage('Explain machine learning simply')"
+                        >
+                            💡 Explain machine learning
+                        </button>
+
+                        <button
+                            onclick="setMessage('Give me a Python coding problem')"
+                        >
+                            💻 Give me a coding problem
+                        </button>
+
+                        <button
+                            onclick="setMessage('What can you help me with?')"
+                        >
+                            ✨ What can you do?
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- Input -->
+
+            <div class="input-wrapper">
+
+                <div class="input-area">
+
+                    <textarea
+                        id="message"
+                        rows="1"
+                        placeholder="Message Gemini..."
+                    ></textarea>
+
+
+                    <button
+                        id="send-button"
+                        onclick="sendMessage()"
+                        title="Send message"
+                    >
+
+                        ➤
+
+                    </button>
+
+                </div>
+
+                <p class="input-hint">
+                    Press Enter to send • Shift + Enter for a new line
+                </p>
+
+            </div>
+
+
+        </main>
+
+    </div>
+
+
+    <script src="/static/script.js"></script>
+
+</body>
+
+</html>
